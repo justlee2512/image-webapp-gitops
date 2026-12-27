@@ -6,6 +6,6 @@ resources:
 images:
   - name: ghcr.io/justlee2512/image-webapp
     newName: ghcr.io/justlee2512/image-webapp
-    newTag: sha-287a1c0a50cb1b56de573c1e36551f55b3eaf4d1
+    newTag: sha-f560d3206548859ffdc7032e72d684856c870287
 commonLabels:
   app.kubernetes.io/environment: production
